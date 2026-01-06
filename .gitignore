@@ -1,0 +1,84 @@
+﻿# Git ignore for ASP.NET Core (.NET 10), Rider/JetBrains, Docker, and common tools
+
+# --- OS & Misc ---
+.DS_Store
+Thumbs.db
+ehthumbs.db
+*.log
+*.tmp
+*.swp
+*.swo
+
+# --- Git metadata (keep repository data; typically no need to ignore .git itself) ---
+# (Intentionally left blank)
+
+# --- .NET build output ---
+[Bb]in/
+[Oo]bj/
+[Rr]elease/
+[Dd]ebug/
+[Bb]uild/
+TestResults/
+.vs/
+*.user
+*.userosscache
+*.suo
+*.cache
+*.csproj.user
+*.vbproj.user
+*.pidb
+*.svclog
+*.pdb
+*.mdb
+*.dll
+
+# NuGet
+packages/
+*.nupkg
+*.snupkg
+*.nuspec
+.nuget/
+
+# Rider / JetBrains / ReSharper
+.idea/
+*.sln.iml
+_ReSharper*/
+*.[Rr]e[Ss]harper
+/.fleet/
+*.DotSettings.user
+
+# VS Code (if present)
+.vscode/
+
+# ASP.NET Core
+appsettings.*.local.json
+appsettings.Local.json
+secrets.json
+
+# Entity Framework / SQLite dev databases
+*.db
+*.sqlite
+*.sqlite3
+migrations/obj/
+
+# Coverage & test artifacts
+coverage/
+coverage*.xml
+*.coverage
+*.coveragexml
+
+# Node tooling (if used in wwwroot tooling pipeline)
+node_modules/
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Docker & Compose
+.env
+.docker/
+docker-compose.override.yml
+
+# Publish & dist outputs
+publish/
+dist/
+out/
